@@ -52,7 +52,7 @@ pub(crate) async fn start_postgres() -> Result<Postgres, Box<dyn Error>> {
         "5s",
         "--health-retries",
         "300",
-        "postgres:18.6-alpine",
+        "postgres:19.0-alpine",
     ])?;
     let postgres = Postgres { id };
     let deadline = Instant::now() + Duration::from_secs(60);
